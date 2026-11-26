@@ -1,7 +1,7 @@
-Ian Musaa | Python Developer | Automation and AI Tools
+# Ian Musaa
+**Python Developer | Data Analysis and AI Tools | Nairobi, Kenya**
 Building practical tools that solve actual problems .Based in Nairobi , Kenya.
-
-    ** What I  Build **
+## What I  Build 
 - REST APIs with fastAPI and Flask
 - API-dashboard: Multi-endpoint data dashboard with pandas reports 
 - Data pipelines and automation scripts in Python 
