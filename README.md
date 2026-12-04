@@ -1,4 +1,4 @@
-# Ian Musaa
+# Ian Mutisya
 **Python Developer | Data Analysis and AI Tools | Nairobi, Kenya**
 Building practical tools that solve actual problems .Based in Nairobi , Kenya.
 ## What I  Build 
